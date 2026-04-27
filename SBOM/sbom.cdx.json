@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Test-Memory-Cycle"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Artistic-2.0"
+          }
+        }
+      ],
+      "name": "perl-Test-Memory-Cycle",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Test-Memory-Cycle"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.06-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "36b8478bcd0c77e17cbf18c7d7cb9e24d8428cf66df1561a8e697d1b583b062b"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "1faafcceddd040150fe2b87138286b8b2614168bef264e4850820437e1f18a3f"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Test-Memory-Cycle@1.06-1",
+      "type": "library",
+      "version": "1.06-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9d53ddfdc964cd8454cb0da4c695b6a3ae47b45839291c34cb9d8d1cfaab3202"
+        }
+      ],
+      "name": "Test-Memory-Cycle-1.06.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/modules/by-module/Test/Test-Memory-Cycle-1.06.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Test-Memory-Cycle-1.06.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Test-Memory-Cycle"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Artistic-2.0"
+          }
+        }
+      ],
+      "name": "perl-Test-Memory-Cycle",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Test-Memory-Cycle"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.06-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "36b8478bcd0c77e17cbf18c7d7cb9e24d8428cf66df1561a8e697d1b583b062b"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "1faafcceddd040150fe2b87138286b8b2614168bef264e4850820437e1f18a3f"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Test-Memory-Cycle@1.06-1",
+      "type": "library",
+      "version": "1.06-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

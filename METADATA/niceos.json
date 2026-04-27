@@ -1,0 +1,112 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-test-memory-cycle:perl-test-memory-cycle:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "coreutils",
+      "make",
+      "perl",
+      "perl(Devel::Cycle) >= 1.07",
+      "perl(ExtUtils::MakeMaker) >= 6.76",
+      "perl(Getopt::Long)",
+      "perl(Scalar::Util)",
+      "perl(Test::Builder)",
+      "perl(Test::Builder::Tester)",
+      "perl(Test::More)",
+      "perl(Test::Pod) >= 1.14",
+      "perl(Test::Pod::Coverage) >= 1.04",
+      "perl(lib)",
+      "perl(strict)",
+      "perl(warnings)"
+    ],
+    "Requires": [
+      "perl(Devel::Cycle) >= 1.07"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-Test-Memory-Cycle@1.06-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "1faafcceddd040150fe2b87138286b8b2614168bef264e4850820437e1f18a3f",
+  "metadata_format": 2,
+  "package_dir": "perl-Test-Memory-Cycle",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-Test-Memory-Cycle.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "Test-Memory-Cycle-1.06.tar.gz",
+        "gost12": "8d22a4e7b7329718fcb82c82f3d111fe736a7cccead0e7e0f1c49deddc518815",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "Test-Memory-Cycle-1.06.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/modules/by-module/Test/Test-Memory-Cycle-1.06.tar.gz",
+        "sha256": "9d53ddfdc964cd8454cb0da4c695b6a3ae47b45839291c34cb9d8d1cfaab3202",
+        "size": 8928,
+        "token": "https://cpan.metacpan.org/modules/by-module/Test/Test-Memory-Cycle-1.06.tar.gz",
+        "wanted": "Test-Memory-Cycle-1.06.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.06-1",
+    "gost12": "fd61af009032f762e218f3f7e3b430f251880a6caa20b97f35ad8121d3f41da7",
+    "license": "Artistic-2.0",
+    "name_tag": "perl-Test-Memory-Cycle",
+    "preprocessed_sha256": "7070985e7eb1e8bfc7ba6ec74fe8c7ab77deecaa15516d46d9228fac09544972",
+    "release": "1",
+    "sha256": "36b8478bcd0c77e17cbf18c7d7cb9e24d8428cf66df1561a8e697d1b583b062b",
+    "summary": "Check for memory leaks and circular memory references",
+    "url": "https://metacpan.org/release/Test-Memory-Cycle",
+    "version": "1.06"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}

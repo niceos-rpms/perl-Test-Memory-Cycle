@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "Test-Memory-Cycle-1.06.tar.gz",
+      "gost12": "8d22a4e7b7329718fcb82c82f3d111fe736a7cccead0e7e0f1c49deddc518815",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "Test-Memory-Cycle-1.06.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/modules/by-module/Test/Test-Memory-Cycle-1.06.tar.gz",
+      "sha256": "9d53ddfdc964cd8454cb0da4c695b6a3ae47b45839291c34cb9d8d1cfaab3202",
+      "size": 8928,
+      "token": "https://cpan.metacpan.org/modules/by-module/Test/Test-Memory-Cycle-1.06.tar.gz",
+      "wanted": "Test-Memory-Cycle-1.06.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-Test-Memory-Cycle",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.06-1",
+    "name": "perl-Test-Memory-Cycle",
+    "release": "1",
+    "version": "1.06"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-Test-Memory-Cycle.spec",
+    "gost12": "fd61af009032f762e218f3f7e3b430f251880a6caa20b97f35ad8121d3f41da7",
+    "preprocessed_sha256": "7070985e7eb1e8bfc7ba6ec74fe8c7ab77deecaa15516d46d9228fac09544972",
+    "sha256": "36b8478bcd0c77e17cbf18c7d7cb9e24d8428cf66df1561a8e697d1b583b062b"
+  }
+}
